@@ -1,0 +1,2 @@
+# QuadEqu
+Quadratic equation library
